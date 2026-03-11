@@ -1,0 +1,30 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "eco_bici",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main_development.dart",
+            // Si tambien definieramos flavor en Android o iOS, tendriamos que  usar 
+            // "args": ["--flavor", "development", "--target", "lib/main_development.dart"]
+            "args": ["--target", "lib/main_development.dart"]
+        },
+        {
+            "name": "eco_bici (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile",
+            "program": "lib/main_qa.dart",
+            "args": ["--target", "lib/main_qa.dart"]
+        },
+        {
+            "name": "eco_bici (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release",
+            "program": "lib/main_production.dart",
+            "args": ["--target", "lib/main_production.dart"]
+        }
+    ]
+}
